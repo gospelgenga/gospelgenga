@@ -2,7 +2,7 @@
  "snapshot": "2026-10-08 SGT, public YouTube watch-page metadata (uploadDate, viewCount, lengthSeconds) for every long-form video on @GospelGenga",
  "channel": {
   "handle": "@GospelGenga",
-  "subscribers_display": "37.1K",
+  "subscribers_display": "37.3K",
   "long_form_videos": 33
  },
  "videos": [
@@ -569,7 +569,21 @@
    "views_at_snapshot": 4079,
    "added_by": "GospelGenga Studio",
    "added_at": "2026-11-20T21:44:04+08:00"
+  },
+  {
+   "id": "daniel-10",
+   "youtube_id": "4U2RRhMXsto",
+   "url": "https://www.youtube.com/watch?v=4U2RRhMXsto",
+   "title": "WHEN MICHAEL FOUGHT THE PRINCE OF PERSIA (Bible Anime)",
+   "lane": "main",
+   "book": "Daniel",
+   "chapters": "10",
+   "published_sgt": "2026-12-04 06:01",
+   "duration_s": 694,
+   "views_at_snapshot": 92,
+   "added_by": "GospelGenga Studio",
+   "added_at": "2026-12-04T06:11:34+08:00"
   }
  ],
- "stats_fetched_at": "2026-12-03T06:31:12+08:00"
+ "stats_fetched_at": "2026-12-04T06:11:41+08:00"
 }
